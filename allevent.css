@@ -1,0 +1,185 @@
+:root {
+    --primary: #2563EB;
+    --background-light: #FFFFFF;
+    --background-dark: #18181B;
+    --zinc-900: #18181B;
+    --zinc-800: #27272A;
+    --zinc-700: #3F3F46;
+    --zinc-600: #52525B;
+    --zinc-500: #71717A;
+    --zinc-100: #F4F4F5;
+}
+
+/* Global */
+body.app-body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--background-light);
+    color: var(--zinc-900);
+}
+
+/* Header */
+.bg-header {
+    background-color: var(--zinc-800);
+}
+
+.brand-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.badge-live {
+    background-color: #DC2626;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.nav-links .nav-link-custom {
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-links .nav-link-custom.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nav-links .nav-link-custom.text-muted-link {
+    color: #D4D4D8;
+}
+
+.nav-links .nav-link-custom:hover {
+    color: #ffffff;
+}
+
+/* Account button */
+.btn-account {
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding-inline: 1.1rem;
+    padding-block: 0.45rem;
+}
+
+/* Override Bootstrap primary color */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+/* Hero section */
+.hero-section {
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 3vw + 1rem, 2.8rem);
+    font-weight: 700;
+    color: var(--zinc-900);
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    color: var(--zinc-600);
+    max-width: 560px;
+}
+
+/* Search box */
+.search-box {
+    max-width: 640px;
+    background-color: var(--background-light);
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.15);
+}
+
+.search-input {
+    border: none;
+    box-shadow: none;
+    font-size: 0.95rem;
+    color: var(--zinc-700);
+}
+
+.search-input::placeholder {
+    color: var(--zinc-500);
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.btn-search {
+    font-weight: 600;
+}
+
+/* Section title */
+.section-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--zinc-900);
+}
+
+/* Event cards */
+.event-card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+}
+
+.event-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.event-body {
+    padding: 1.2rem;
+}
+
+.event-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: var(--zinc-900);
+}
+
+.event-date {
+    font-size: 0.9rem;
+    color: var(--zinc-600);
+}
+
+.event-location {
+    font-size: 0.9rem;
+    color: var(--zinc-500);
+}
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) {
+    .hero-section {
+        padding-top: 1.5rem;
+        padding-bottom: 2rem;
+    }
+
+    .search-box {
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+    }
+}

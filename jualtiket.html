@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TiketKU - Jual Tiket Anda</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <!-- Material Symbols (kalau nanti mau pakai ikon) -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="jualtiket.css" />
+    <script src="tiketku.js"></script>
+</head>
+
+<body class="app-body">
+    <div class="d-flex flex-column min-vh-100">
+        <!-- HEADER -->
+        <header class="bg-header shadow-sm">
+            <div class="container px-3 px-sm-4 px-lg-5">
+                <div class="d-flex align-items-center justify-content-between" style="height: 64px;">
+                    <div class="d-flex align-items-center gap-4">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none">
+                            <span class="logo-text">TiketKU</span>
+                            <span class="badge-live">LIVE</span>
+                        </a>
+                        <nav class="d-none d-md-flex align-items-center gap-3 nav-links small">
+                            <a href="#" class="nav-link-custom">Beranda</a>
+                            <a href="#" class="nav-link-custom">Semua Acara</a>
+                            <a href="#" class="nav-link-custom">Kategori</a>
+                            <a href="#" class="nav-link-custom nav-link-active">Jual Tiket</a>
+                            <a href="#" class="nav-link-custom">Acara Terdekat</a>
+                        </nav>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <a href="#" class="btn btn-primary btn-account">
+                            Akun Saya
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN -->
+        <main class="flex-grow-1">
+            <div class="container px-3 px-sm-4 px-lg-5 py-5">
+                <div class="mx-auto" style="max-width: 960px;">
+                    <!-- Heading -->
+                    <div class="text-center mb-4 mb-md-5">
+                        <h1 class="page-title">
+                            Jual Tiket Anda dengan Mudah
+                        </h1>
+                        <p class="page-subtitle">
+                            Isi detail acara dan tiket Anda di bawah ini untuk mulai menjual.
+                        </p>
+                    </div>
+
+                    <!-- Card Form -->
+                    <div class="card-form">
+                        <form action="#" method="POST">
+                            <!-- DETAIL ACARA -->
+                            <div class="mb-4 mb-md-5">
+                                <h2 class="section-heading">
+                                    Detail Acara
+                                </h2>
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="event-name" class="form-label form-label-custom">
+                                            Nama Acara
+                                        </label>
+                                        <input type="text"
+                                               id="event-name"
+                                               name="event-name"
+                                               class="form-control form-control-custom"
+                                               placeholder="Contoh: Festival Musik Senja">
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="event-date" class="form-label form-label-custom">
+                                            Tanggal Acara
+                                        </label>
+                                        <input type="date"
+                                               id="event-date"
+                                               name="event-date"
+                                               class="form-control form-control-custom">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="event-venue" class="form-label form-label-custom">
+                                            Venue atau Lokasi
+                                        </label>
+                                        <input type="text"
+                                               id="event-venue"
+                                               name="event-venue"
+                                               class="form-control form-control-custom"
+                                               placeholder="Contoh: Stadion Gelora Bung Karno, Jakarta">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- INFORMASI TIKET -->
+                            <div class="mb-4 mb-md-5">
+                                <h2 class="section-heading">
+                                    Informasi Tiket
+                                </h2>
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="ticket-category" class="form-label form-label-custom">
+                                            Kategori Tiket
+                                        </label>
+                                        <select id="ticket-category"
+                                                name="ticket-category"
+                                                class="form-select form-control-custom">
+                                            <option>Reguler</option>
+                                            <option>VIP</option>
+                                            <option>VVIP</option>
+                                            <option>Festival</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="ticket-quantity" class="form-label form-label-custom">
+                                            Jumlah Tiket
+                                        </label>
+                                        <input type="number"
+                                               id="ticket-quantity"
+                                               name="ticket-quantity"
+                                               min="1"
+                                               value="1"
+                                               class="form-control form-control-custom">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="ticket-price" class="form-label form-label-custom">
+                                            Harga per Tiket (Rp)
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text prefix-rp">Rp</span>
+                                            <input type="text"
+                                                   id="ticket-price"
+                                                   name="ticket-price"
+                                                   placeholder="0"
+                                                   class="form-control form-control-custom no-left-radius">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="ticket-description" class="form-label form-label-custom">
+                                            Deskripsi Tambahan (Opsional)
+                                        </label>
+                                        <textarea id="ticket-description"
+                                                  name="ticket-description"
+                                                  rows="3"
+                                                  class="form-control form-control-custom"
+                                                  placeholder="Contoh: Tiket elektronik akan dikirim via email. Posisi duduk di Sektor A."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SUBMIT -->
+                            <div class="pt-3 border-top d-flex justify-content-end">
+                                <button type="submit" class="btn btn-primary btn-submit">
+                                    Jual Tiket Saya
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

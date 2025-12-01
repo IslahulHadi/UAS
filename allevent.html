@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Event Ticketing</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="allevent.css" />
+    <script src="tiketku.js"></script>
+</head>
+
+<body class="app-body">
+    <div id="root">
+        <!-- HEADER -->
+        <header class="bg-header text-white shadow-sm">
+            <div class="container py-3 d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-4">
+                    <div class="d-flex align-items-center gap-2">
+                        <h1 class="mb-0 brand-title">TiketKU</h1>
+                        <span class="badge-live">LIVE</span>
+                    </div>
+                    <nav class="d-none d-md-flex align-items-center gap-3 nav-links">
+                        <a href="home.html" class="nav-link-custom text-muted-link">Beranda</a>
+                        <a href="allevent.html" class="nav-link-custom active">Semua Acara</a>
+                        <a href="kategori.html" class="nav-link-custom text-muted-link">Kategori</a>
+                        <a href="jualtiket.html" class="nav-link-custom text-muted-link">Jual Tiket</a>
+                        <a href="acaraterdekat.html" class="nav-link-custom text-muted-link">Acara Terdekat</a>
+                    </nav>
+                </div>
+                <button class="btn btn-primary btn-account">
+                    Akun Saya
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN -->
+        <main class="container py-5">
+            <!-- HERO -->
+            <section class="text-center py-5 hero-section">
+                <h2 class="hero-title mb-3">
+                    Temukan Tiket Acara Impianmu! 🎤⚽️
+                </h2>
+                <p class="hero-subtitle mx-auto mb-4">
+                    Konser Internasional, Pertandingan Olahraga, Festival, dan Teater terbaik.
+                </p>
+
+                <div class="search-box mx-auto d-flex flex-column flex-sm-row align-items-stretch gap-2">
+                    <input type="text"
+                           class="form-control search-input flex-grow-1"
+                           placeholder="Cari Konser, Venue, atau Kota...">
+                    <button class="btn btn-primary btn-search">
+                        Cari Tiket
+                    </button>
+                </div>
+            </section>
+
+            <!-- LIST EVENT -->
+            <section>
+                <h3 class="section-title mb-4">Acara Tersedia</h3>
+
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmpILMibsnRUTTjvpJ84I8fPfnSFHT5lw9uHhFpw88cvTCc97Y36WKpOzbqoT9yZ8HDS1DDNVSspsW9aGTMshuImJu3lHDAckBPgJPnldKY3SduHdyWtYm4SH8KhIdaDpEfSP8AWypdkiUodnLimHbqSXKo6pinbTmEXngwWxJ-ZxGD18jbkBn7RPRigZyzOywkx9exv-K2FDB-keXUNiX2mBcd8TVWf6BYuyqvvT6b3cPN1fyb-gCk0zw61KT3UYXlSCeULnnLbw"
+                                 alt="Band performing on a brightly lit stage">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Konser Musik Populer</h4>
+                                <p class="event-date mb-2">Sabtu, 15 Agustus 2024</p>
+                                <p class="event-location flex-grow-1">Stadion Utama Gelora Bung Karno, Jakarta</p>
+                                <button class="btn btn-primary w-100 mt-3">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAEKrcZPCNooRFyhMg76db2BL49T7hy9pGYi3KDEuUXgRGvaI4KB0FenfUrCLkJq26IsLyg20QJVgBCEasAxcNClucfBNun5fc31ICucn403Yq0JH-ZuxROH2RDfe8WPz3sr7YozzwfCizWiJb4BKSbFEk9oVDBqay0HfHvJul9Vgc-PxazH6GFByPhiZbxvVyxEXgXq251eHr1nGu1H32o7EkSD9plq_oP-P9zfg_JzffgoY3iThAL9SA4S5yHyjShyeueCYswgs"
+                                 alt="Excited crowd at an outdoor music festival">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Festival Musik Indie</h4>
+                                <p class="event-date mb-2">Minggu, 23 Agustus 2024</p>
+                                <p class="event-location flex-grow-1">Lapangan Banteng, Jakarta</p>
+                                <button class="btn btn-primary w-100 mt-3">Beli Tiket</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtbQvPMhaBgYVfv0Q4R78Js93HmrjNzHeQ-r2JvhJla32SaowQj0WGK-aLvP2ZVqU9VrsSmF4xLkeu6XVKtqaj_3UKFkQNAIgoodqWBdDtkSSYGYG144EvWg9FXNE2YCLTG4QShoLJh8B6IEP3G-_MQPs90gpPhCfuqBBUwpzlbI52jzZw2AmOhMEBbarxd9DN3Hj4VNUP_Xk8yfRQ41YWbvix-QGsxG_WZWQ7_ERN4XvN6C7ZOoywS-RcUK_NHJkLC0U13JxIcqY"
+                                 alt="Soccer player kicking a ball in a stadium">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Pertandingan Sepak Bola Liga 1</h4>
+                                <p class="event-date mb-2">Jumat, 28 Agustus 2024</p>
+                                <p class="event-location flex-grow-1">Stadion Patriot Candrabhaga, Bekasi</p>
+                                <button class="btn btn-primary w-100 mt-3">Beli Tiket</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeyEVihNiYs5m0t8Fa-qfJhf4Iej1-gUysjvvEXMRvTnxFMUyB2QApRRjFzJ3tOPv2-uppEE1hWkVEelyDs2vE99SHEUYbOfrFbOvalamC5XM-0f66EhBMtDdI3ZvJV1gR8JeTkOPZkOze77ttONC6FuT7RfhGu6Xsiw91kmu1nQ59HOa8QIW6udlA8JQeHlTzKnAi0KQrUd-4ddMnYkhLq5L-SC6yZTzV7BaJWivxK37uQNahPFG4LwnUVONMZvgz1iXo4l6cKJ0"
+                                 alt="Actors performing a dramatic scene in a theater">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Pentas Teater Klasik</h4>
+                                <p class="event-date mb-2">Kamis, 03 September 2024</p>
+                                <p class="event-location flex-grow-1">Teater Besar, Taman Ismail Marzuki</p>
+                                <button class="btn btn-primary w-100 mt-3">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_XcQ9oOxIR8AUBrEDfbVPVFy8bM_CrGSqjPUkpCRPaD9iU8nHI-wxDh-qzIqjbhhgD5Vt41mXfcvnEzpb0tnWmNu1LLf5WjWX7aWaN1JR324p8Ky4SP1sS9lbV2MZjdqWO94SA3ROVNxfS5oft_A8bYniKqqIp7DRAOpkA4vLoCdiTfJt2P1o1XEKfSZdy-cIwvkjdNOyxRDs8H5iHyTNPvZh1JSatFS3tUHHHIy2bAObTXzTJLYgYBTxE-sv9Z0PX898-t8LoXw"
+                                 alt="Comedian on stage with a microphone">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Stand Up Comedy Show</h4>
+                                <p class="event-date mb-2">Sabtu, 12 September 2024</p>
+                                <p class="event-location flex-grow-1">Balai Kartini, Jakarta</p>
+                                <button class="btn btn-primary w-100 mt-3">Beli Tiket</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="event-card h-100 d-flex flex-column">
+                            <img class="event-image"
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ys98y-LRTYJXTsVHmK_E1faiu9MiEc-mLQv2acOMN01wsvMd_PlIZT_mhU0vWbZMlP2tyXsqq8-rzjl83-mo4gz5kyXo7jxt1sDLrFWqhS4VJw-P4_PZpYvTv3QYuIqhT9tb_91WZ9-3KWXyITnspUobbypgwmNDdE59lHbpxr5eruXC2D9HKLMWuF3eMqRXbSfH1hesmMC8FIzRu81pgfv0Fwj3cq-ffrJfUWBTjAMgN3bha-pVaCVGjuhG3j1wDAplZXAjJQw"
+                                 alt="Colorful art installations at an art exhibition">
+                            <div class="event-body d-flex flex-column flex-grow-1">
+                                <h4 class="event-title">Pameran Seni Kontemporer</h4>
+                                <p class="event-date mb-2">Senin, 21 September 2024</p>
+                                <p class="event-location flex-grow-1">Galeri Nasional Indonesia, Jakarta</p>
+                                <button class="btn btn-primary w-100 mt-3">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

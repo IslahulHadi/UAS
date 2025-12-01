@@ -1,0 +1,227 @@
+:root {
+    --primary: #2563EB;
+    --background-light: #FFFFFF;
+    --background-dark: #111827;
+    --gray-900: #111827;
+    --gray-800: #1F2933;
+    --gray-700: #374151;
+    --gray-600: #4B5563;
+    --gray-400: #9CA3AF;
+    --gray-200: #E5E7EB;
+}
+
+/* Global */
+body.app-body {
+    margin: 0;
+    font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--background-light);
+    color: var(--gray-800);
+}
+
+/* HEADER */
+.bg-header {
+    background-color: #111827; /* dark gray */
+}
+
+.logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.badge-live {
+    background-color: #EF4444;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+/* NAV LINKS */
+.nav-links .nav-link-custom {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #E5E7EB;
+    transition: color 0.2s ease;
+}
+
+.nav-links .nav-link-custom:hover {
+    color: #D1D5DB;
+}
+
+.nav-links .nav-link-active {
+    color: #ffffff;
+}
+
+/* ACCOUNT BUTTON */
+.btn-account {
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    padding-block: 0.45rem;
+    padding-inline: 1.1rem;
+}
+
+/* Primary button color override */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+/* HERO AREA */
+.hero-title {
+    font-size: clamp(1.9rem, 3vw + 0.9rem, 2.4rem);
+    font-weight: 700;
+    color: var(--gray-900);
+}
+
+.hero-subtitle {
+    color: var(--gray-600);
+    font-size: 0.98rem;
+}
+
+/* SEARCH FORM */
+.search-form {
+    border-radius: 0.75rem;
+    border: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.search-input {
+    border: none;
+    box-shadow: none;
+    font-size: 0.95rem;
+    padding-block: 0.85rem;
+    padding-inline: 1rem;
+}
+
+.search-input:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #6B7280;
+}
+
+.search-button {
+    font-weight: 600;
+    border-radius: 0;
+    padding-inline: 1.5rem;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--gray-900);
+}
+
+/* CATEGORY CARDS */
+.category-card {
+    position: relative;
+    text-align: center;
+    padding: 1.5rem 1.25rem;
+    border-radius: 0.75rem;
+    border: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+}
+
+/* Icon wrapper */
+.category-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin: 0 auto 1rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Icon sizes */
+.category-icon {
+    font-size: 2rem;
+}
+
+/* Icon background variants */
+.bg-blue-soft {
+    background-color: #DBEAFE;
+}
+.bg-green-soft {
+    background-color: #DCFCE7;
+}
+.bg-purple-soft {
+    background-color: #EDE9FE;
+}
+.bg-yellow-soft {
+    background-color: #FEF9C3;
+}
+.bg-red-soft {
+    background-color: #FEE2E2;
+}
+.bg-indigo-soft {
+    background-color: #E0E7FF;
+}
+.bg-pink-soft {
+    background-color: #FCE7F3;
+}
+.bg-gray-soft {
+    background-color: #F3F4F6;
+}
+
+/* Icon color variants */
+.text-green {
+    color: #22C55E;
+}
+.text-purple {
+    color: #A855F7;
+}
+.text-yellow {
+    color: #EAB308;
+}
+.text-red {
+    color: #EF4444;
+}
+.text-indigo {
+    color: #4F46E5;
+}
+.text-pink {
+    color: #EC4899;
+}
+
+/* Category text */
+.category-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 0.25rem;
+}
+
+.category-count {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+}
+
+/* Responsiveness */
+@media (max-width: 575.98px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+}

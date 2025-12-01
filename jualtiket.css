@@ -1,0 +1,169 @@
+:root {
+    --primary: #2563eb;
+    --background-light: #f9fafb;
+    --background-dark: #111827;
+    --gray-800: #1f2933;
+    --gray-900: #111827;
+    --gray-700: #374151;
+    --gray-600: #4b5563;
+    --gray-400: #9ca3af;
+    --gray-200: #e5e7eb;
+}
+
+/* Global */
+body.app-body {
+    margin: 0;
+    font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--background-light);
+    color: var(--gray-800);
+}
+
+/* HEADER */
+.bg-header {
+    background-color: #1f2937; /* mirip gray-800 */
+    color: #ffffff;
+}
+
+.logo-text {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.badge-live {
+    background-color: #ef4444;
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 999px;
+}
+
+/* NAV LINKS */
+.nav-links .nav-link-custom {
+    text-decoration: none;
+    color: #e5e7eb;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+}
+
+.nav-links .nav-link-custom:hover {
+    color: #f9fafb;
+}
+
+.nav-links .nav-link-active {
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* ACCOUNT BUTTON */
+.btn-account {
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    padding-block: 0.45rem;
+    padding-inline: 1.1rem;
+}
+
+/* Primary buttons override */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* PAGE HEADING */
+.page-title {
+    font-size: clamp(2rem, 3vw + 0.6rem, 2.8rem);
+    font-weight: 700;
+    color: var(--gray-900);
+}
+
+.page-subtitle {
+    font-size: 1rem;
+    color: var(--gray-600);
+}
+
+/* CARD FORM */
+.card-form {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+@media (max-width: 575.98px) {
+    .card-form {
+        padding: 1.4rem;
+    }
+}
+
+/* SECTION HEADING */
+.section-heading {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding-bottom: 0.6rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    color: var(--gray-900);
+}
+
+/* FORM ELEMENTS */
+.form-label-custom {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--gray-700);
+}
+
+.form-control-custom,
+.form-control-custom:focus,
+.form-select.form-control-custom {
+    font-size: 0.9rem;
+    border-radius: 0.375rem;
+    border-color: #d1d5db;
+    background-color: #f9fafb;
+    box-shadow: none;
+    color: var(--gray-800);
+}
+
+.form-control-custom:focus,
+.form-select.form-control-custom:focus {
+    border-color: var(--primary);
+    outline: 0;
+    box-shadow: 0 0 0 0.15rem rgba(37, 99, 235, 0.2);
+}
+
+/* Input group "Rp" */
+.prefix-rp {
+    background-color: #f3f4f6;
+    border-color: #d1d5db;
+    font-size: 0.9rem;
+    color: var(--gray-600);
+}
+
+.no-left-radius {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* TEXTAREA */
+textarea.form-control-custom {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.btn-submit {
+    font-size: 1rem;
+    font-weight: 700;
+    padding-inline: 2rem;
+    padding-block: 0.75rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}

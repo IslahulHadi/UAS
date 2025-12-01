@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Event Categories</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="kategori.css" />
+    <script src="tiketku.js"></script>
+
+
+</head>
+
+<body class="app-body">
+    <div class="d-flex flex-column min-vh-100">
+        <!-- HEADER -->
+<header class="bg-header text-white shadow-sm">
+      <div class="container px-3 px-sm-4 px-lg-5">
+        <div class="d-flex align-items-center justify-content-between" style="height: 64px;">
+          <div class="d-flex align-items-center gap-4">
+            <div class="d-flex align-items-center gap-2">
+              <span class="fw-bold fs-4 text-white">TiketKU</span>
+              <span class="badge-live">LIVE</span>
+            </div>
+            <nav class="d-none d-md-flex align-items-center gap-3 nav-links small">
+              <a class="nav-link-custom muted" href="home.html">Beranda</a>
+              <a class="nav-link-custom muted" href="allevent.html">Semua Acara</a>
+              <a class="nav-link-custom active" href="kategori.html">Kategori</a>
+              <a class="nav-link-custom muted" href="jualtiket.html">Jual Tiket</a>
+              <a class="nav-link-custom muted" href="acaraterdekat.html">Acara Terdekat</a>
+            </nav>
+          </div>
+          <div class="d-flex align-items-center">
+            <a href="#" class="btn btn-primary btn-account">
+              Akun Saya
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+        <!-- MAIN -->
+        <main class="flex-grow-1">
+            <div class="container px-3 px-sm-4 px-lg-5 py-5">
+                <!-- Hero text + search -->
+                <div class="text-center mb-5">
+                    <h1 class="hero-title mb-2">
+                        Temukan Tiket Acara Impianmu! 🎤⚽
+                    </h1>
+                    <p class="hero-subtitle mb-4">
+                        Konser Internasional, Pertandingan Olahraga, Festival, dan Teater terbaik.
+                    </p>
+                    <div class="mx-auto" style="max-width: 540px;">
+                        <form class="search-form d-flex align-items-stretch">
+                            <input type="text"
+                                   class="form-control search-input"
+                                   placeholder="Cari Konser, Venue, atau Kota..." />
+                            <button type="submit" class="btn btn-primary search-button">
+                                Cari Tiket
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <section>
+                    <h2 class="section-title mb-4">
+                        Jelajahi Berdasarkan Kategori
+                    </h2>
+                    <div class="row g-4">
+                        <!-- Musik -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-blue-soft">
+                                    <span class="material-icons category-icon text-primary">music_note</span>
+                                </div>
+                                <h3 class="category-title">Musik</h3>
+                                <p class="category-count">128 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat acara musik"></a>
+                            </div>
+                        </div>
+
+                        <!-- Olahraga -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-green-soft">
+                                    <span class="material-icons category-icon text-green">sports_soccer</span>
+                                </div>
+                                <h3 class="category-title">Olahraga</h3>
+                                <p class="category-count">89 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat acara olahraga"></a>
+                            </div>
+                        </div>
+
+                        <!-- Seni & Teater -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-purple-soft">
+                                    <span class="material-icons category-icon text-purple">palette</span>
+                                </div>
+                                <h3 class="category-title">Seni &amp; Teater</h3>
+                                <p class="category-count">76 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat acara seni &amp; teater"></a>
+                            </div>
+                        </div>
+
+                        <!-- Festival -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-yellow-soft">
+                                    <span class="material-icons category-icon text-yellow">celebration</span>
+                                </div>
+                                <h3 class="category-title">Festival</h3>
+                                <p class="category-count">45 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat festival"></a>
+                            </div>
+                        </div>
+
+                        <!-- Konferensi -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-red-soft">
+                                    <span class="material-icons category-icon text-red">groups</span>
+                                </div>
+                                <h3 class="category-title">Konferensi</h3>
+                                <p class="category-count">58 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat konferensi"></a>
+                            </div>
+                        </div>
+
+                        <!-- Workshop -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-indigo-soft">
+                                    <span class="material-icons category-icon text-indigo">brush</span>
+                                </div>
+                                <h3 class="category-title">Workshop</h3>
+                                <p class="category-count">32 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat workshop"></a>
+                            </div>
+                        </div>
+
+                        <!-- Keluarga -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-pink-soft">
+                                    <span class="material-icons category-icon text-pink">family_restroom</span>
+                                </div>
+                                <h3 class="category-title">Keluarga</h3>
+                                <p class="category-count">21 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat acara keluarga"></a>
+                            </div>
+                        </div>
+
+                        <!-- Semua Acara -->
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="category-card">
+                                <div class="category-icon-wrapper bg-gray-soft">
+                                    <span class="material-icons category-icon text-secondary">grid_view</span>
+                                </div>
+                                <h3 class="category-title">Semua Acara</h3>
+                                <p class="category-count">457 Acara</p>
+                                <a href="#" class="stretched-link" aria-label="Lihat semua acara"></a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
